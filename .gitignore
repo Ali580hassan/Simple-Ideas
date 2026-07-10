@@ -1,0 +1,15 @@
+node_modules
+.env
+
+frontend/node_modules
+backend/node_modules
+
+frontend/.next
+frontend/out
+
+backend/uploads
+
+dist
+build
+
+.DS_Store
